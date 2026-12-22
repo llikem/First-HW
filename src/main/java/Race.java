@@ -1,9 +1,10 @@
 public class Race {
-    static String leader;
-    static int distance = 0;
+    static final int RACE_DURATION_HOURS = 24;
+    String leader;
+    int distance = 0;
 
-    public static String getLeader(int speed, String name) {
-        int currentDistance = speed * 24;
+    public String getLeader(int speed, String name) {
+        int currentDistance = speed * RACE_DURATION_HOURS;
         if (currentDistance > distance) {
             distance = currentDistance;
             leader = name;
