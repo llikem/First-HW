@@ -3,12 +3,11 @@ public class Race {
     String leader;
     int distance = 0;
 
-    public String getLeader(int speed, String name) {
+    public void getLeader(int speed, String name) {
         int currentDistance = speed * RACE_DURATION_HOURS;
         if (currentDistance > distance) {
             distance = currentDistance;
             leader = name;
         }
-        return leader;
     }
 }
